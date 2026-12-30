@@ -1,0 +1,7 @@
+# Ignore everything by default
+*
+
+# Only track these files
+!.gitignore
+!AGENT.md
+!refund.py
